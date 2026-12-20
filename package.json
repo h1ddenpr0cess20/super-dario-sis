@@ -1,0 +1,23 @@
+{
+  "name": "super-dario-sis",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Super Dario Sis: the Dario Kart sequel. A 3D platformer on the Madness Engine, starring Daniela and the search for her teddy bear.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "bake": "node scripts/bake.mjs",
+    "build": "node scripts/bake.mjs && vite build",
+    "preview": "vite preview",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "madness-engine": "github:h1ddenpr0cess20/madness-engine"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
