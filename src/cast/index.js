@@ -1,4 +1,4 @@
-import { person } from 'madness-engine/characters/person';
+import { person } from 'madness-classics/characters/person';
 import daniela from './daniela.js';
 import sbf from './sbf.js';
 import { moves } from './moves.js';

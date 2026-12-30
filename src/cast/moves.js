@@ -1,4 +1,4 @@
-import { hold } from 'madness-engine/characters/person';
+import { hold } from 'madness-classics/characters/person';
 
 /**
  * How the two of them move in a platformer, on top of the cast's own clips
