@@ -1,5 +1,5 @@
-import { paintSky } from 'madness-engine/textures/skies/horizons';
-import { paintRoom } from 'madness-engine/textures/rooms/venue';
+import { paintSky } from 'madness-classics/textures/skies/horizons';
+import { paintRoom } from 'madness-classics/textures/rooms/venue';
 
 /**
  * The pieces a level is written in. Everything is in tiles, y up, and a
